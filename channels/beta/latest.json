@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0-beta.3",
-  "notes": "### Added\n- The most recently submitted command and its output have a subtle accent background and left edge. A small terminal copy button copies that block as plain text, without the following prompt. Each pane keeps its own block, and full-screen applications hide the highlight and button.\n- Command boundaries use OSC 133/633 shell integration when provided; ordinary shells use a prompt-based fallback. No scripts are installed on the server and ANSI output is unchanged.",
-  "pub_date": "2026-12-01T02:16:12Z",
+  "version": "0.4.0-beta.4",
+  "notes": "### Added\n- Right-click the highlighted command and output to copy the entire block, including when right-click paste is disabled.\n\n### Changed\n- The command highlight fades gently across the terminal. Hover over the copy button for a reminder of the right-click shortcut.",
+  "pub_date": "2026-12-01T11:42:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFBaYmhWT3BWUGxJenFBQWhaQ011N3lTdzQwNUxPaFl4L0FuYWFNMkRtTVNqUjBxYmx4L2krQVRDQ3djYncwRktIL1RuMi9KL1h5UlVlRFVTTzN0cXBtT1NYcjdTc3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkxMzcyCWZpbGU6VmVsYVRlcm1fMC40LjAtYmV0YS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMC1iZXRhLjMKcHJvaGhHa0QyR1poNTE5MHFINktxV3JBRG1PMnVvUGJZeHdDdGVQL0dJZFpnTHExakp4WHo4RnpwVGZOM21HREhvSUx2WXdpMnZxNi80dE5JSFplQ2c9PQo=",
-      "url": "https://github.com/VAR7IANT/Velaterm-updates/releases/download/v0.4.0-beta.3/VelaTerm_0.4.0-beta.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFBaYmhWT3BWUHNkbEgvcXAvTE9WSk9XTlB4czBpcmhjQ000Z0FuN0Y4SWJ1c1NrUXFTOHZwNW0zQUt6dFhoVmR5ZWNlTG9hOG5UUkwzU0NoNlhpKzJXV0dKUktPOUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1MzIwCWZpbGU6VmVsYVRlcm1fMC40LjAtYmV0YS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMC1iZXRhLjQKZWp5aWhUTE5LOTZWYk1KNitVS2Z5TVczSi9OMWFXMFBIejN0cXBqT1Bic3ViekZQMi93MGZRUm9kUVYwSk9YZkdOYjhKNG1lSGwxWlZhWE95eStnQUE9PQo=",
+      "url": "https://github.com/VAR7IANT/Velaterm-updates/releases/download/v0.4.0-beta.4/VelaTerm_0.4.0-beta.4_x64-setup.exe"
     }
   }
 }
