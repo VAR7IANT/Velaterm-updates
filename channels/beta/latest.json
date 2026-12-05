@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0-beta.4",
-  "notes": "### Added\n- Right-click the highlighted command and output to copy the entire block, including when right-click paste is disabled.\n\n### Changed\n- The command highlight fades gently across the terminal. Hover over the copy button for a reminder of the right-click shortcut.",
-  "pub_date": "2026-12-01T11:42:00Z",
+  "version": "0.4.0-beta.5",
+  "notes": "- Remember complete passwords and key passphrases permanently by default, including when a connection is saved without connecting.\n- Preserve a saved connection's password when editing its port, hostname or username, and reuse it after restarting or reconnecting.\n- Add **Export with passwords** and **Import connections** in Saved hosts. Portable JSON backups contain full remembered passwords, key passphrases and trusted host fingerprints.\n- Migrate passwords still available in the native credential store from earlier versions into saved connection profiles, including an earlier port recorded in connection history.",
+  "pub_date": "2026-12-05T13:29:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFBaYmhWT3BWUHNkbEgvcXAvTE9WSk9XTlB4czBpcmhjQ000Z0FuN0Y4SWJ1c1NrUXFTOHZwNW0zQUt6dFhoVmR5ZWNlTG9hOG5UUkwzU0NoNlhpKzJXV0dKUktPOUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1MzIwCWZpbGU6VmVsYVRlcm1fMC40LjAtYmV0YS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMC1iZXRhLjQKZWp5aWhUTE5LOTZWYk1KNitVS2Z5TVczSi9OMWFXMFBIejN0cXBqT1Bic3ViekZQMi93MGZRUm9kUVYwSk9YZkdOYjhKNG1lSGwxWlZhWE95eStnQUE9PQo=",
-      "url": "https://github.com/VAR7IANT/Velaterm-updates/releases/download/v0.4.0-beta.4/VelaTerm_0.4.0-beta.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFBaYmhWT3BWUHE5WENIRldMcDNGd3F4azBpaDQ1NmRTbzEzb2FKYzRKNC9Mdi9Ka0VQK0dqYUdOcGRvWGlSeDI0bEw0L3ZleExwNEVhaG1rWEswU1VXclJSUHpUT1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc3MzY0CWZpbGU6VmVsYVRlcm1fMC40LjAtYmV0YS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMC1iZXRhLjUKNm1qMXczUnkyd3dPUkY5eklkRzhzK2oxS0F2UjVGSkRtQkxPRFlnZXNnYTBqUHg3US9zUklmbVZTU0V4bDNLYmdNc2pGT3NvODVzcHExUktjUHVyQUE9PQo=",
+      "url": "https://github.com/VAR7IANT/Velaterm-updates/releases/download/v0.4.0-beta.5/VelaTerm_0.4.0-beta.5_x64-setup.exe"
     }
   }
 }
